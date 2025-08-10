@@ -1,5 +1,8 @@
-Welcome to the WebDevelopment wiki!
+<h1>Web Development</h1>
 
 <h2>Contents</h2>
-* Styling with CSS
-* Web Development using Javascript
+<ul>
+<li>Styling with CSS</li>
+<li>Web applications using javasript</li>
+</ul>
+
